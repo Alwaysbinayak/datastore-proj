@@ -1,0 +1,16 @@
+# apiVersion: v1
+# kind: ConfigMap
+# metadata:
+#   name: datastore-be-cm
+# data:
+#   SPRING_DATASOURCE_URL: jdbc:mysql://datastore-mysql-db.cp6iaig2gvk7.ap-south-1.rds.amazonaws.com:3306/datastoredb
+#   SPRING_DATASOURCE_USERNAME: admin
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: datastore-be-cm
+  namespace: backend
+data:
+  mysqlHost: jdbc:mysql://database-1.crwmkuwy8ylo.ap-south-1.rds.amazonaws.com:3306/datastoredb
+  mysqlUname: admin
